@@ -61,3 +61,4 @@ datasets/
 *.hdf5
 checkpoints/
 weights/
+bottle_complete.tar.xz
